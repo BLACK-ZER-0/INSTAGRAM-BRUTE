@@ -96,7 +96,7 @@ This script showcases your coding ability and understanding of HTTP requests, th
 
  pkg install nano
 
- git clone https://github.com/ADIRTTA/INSTAGRAM-BRUTE.git
+ git clone https://github.com/BLACK-ZER-0/INSTAGRAM-BRUTE.git
 
  cd INSTAGRAM-BRUTE
 
